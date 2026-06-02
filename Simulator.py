@@ -11,7 +11,7 @@ diffusion_coefficient = boltzmann_constant * temperature / (6 * math.pi * dynami
 
 # Simulation parameters
 NUM_PARTICLES = 1000
-dt = 0.0000075               # time step in seconds (increase for larger steps)
+dt = 0.0000075              # time step in seconds (increase for larger steps)
 SCALE = 1e9                 # conversion: 1 pixel = 1 nm
 FRAME_DELAY_MS = 200        # milliseconds between frames (Increase for slower animation)
 show_trails = False         # set to True to show particle trails
