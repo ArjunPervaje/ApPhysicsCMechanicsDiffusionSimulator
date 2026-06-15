@@ -5,8 +5,8 @@ import math
 # Physics constants
 boltzmann_constant = 1.380649e-23
 temperature = 300           # Kelvin
-dynamic_viscosity = 0.001   # Pa·s (water at room temp)
-radius = 1e-8               # particle radius in meters (10 nm)
+dynamic_viscosity = 0.001   # Pa·s
+radius = 1e-8               # particle radius in meters 
 diffusion_coefficient = boltzmann_constant * temperature / (6 * math.pi * dynamic_viscosity * radius)
 
 # Simulation parameters
