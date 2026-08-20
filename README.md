@@ -29,16 +29,6 @@ This simulator models the diffusion of particles in a system, demonstrating key 
    cd ApPhysicsCMechanicsDiffusionSimulator
    ```
 
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-   
-   (If `requirements.txt` doesn't exist, common dependencies include):
-   ```bash
-   pip install matplotlib numpy pygame
-   ```
-
 ## Usage
 
 Run the simulator:
